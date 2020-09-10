@@ -12,5 +12,8 @@ For the application to do its magic effectively, it needs to be able to clearly 
 
 # Examples sheets
 ## Turnquest
-
+![Image is in repo under docs/](https://github.com/rad10/OCR-to-CSV/blob/Python/docs/turnquestSigninFillable-1.jpg)
 ## stemtech
+![Image is in repo under docs/](https://github.com/rad10/OCR-to-CSV/blob/Python/docs/STEMTechSigninFilled-1.jpg)
+
+![Image is in repo under docs/](https://github.com/rad10/OCR-to-CSV/blob/Python/docs/STEMTechSigninFilled-2.jpg)
